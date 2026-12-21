@@ -109,11 +109,12 @@ textarea {
 
 /* AI summary add-on on: its box replaces degoog's short answer (.glance-box), even while it is still writing.
    The short answer comes back when the summary failed, or said no with a quote block first (homelab's summary-door does). */
-#at-a-glance:has(.glance-ai):not(:has(.glance-ai-stream[data-state="error"], .glance-ai-stream > blockquote:first-child)) .glance-box {
+#at-a-glance:has(.glance-ai):not(:has(.glance-ai-stream[data-state="error"], .glance-ai-stream > blockquote:first-child)) .results-slot-panel:has(.glance-box):not(:has(.glance-ai)) {
   display: none !important;
 }
 .glance-ai-stream > blockquote:first-child {
-  margin: 0;
-  padding: 0;
-  border: 0;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  font-style: normal !important;
 }
