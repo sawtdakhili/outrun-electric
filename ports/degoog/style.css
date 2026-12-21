@@ -97,8 +97,9 @@ textarea {
   box-shadow: none !important;
 }
 
+/* Same selection colour as the Ghostty port */
 ::selection {
-  background: #1f1147;
+  background: #BA45A3;
   color: #f2f3f7;
 }
 
