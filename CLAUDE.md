@@ -84,6 +84,10 @@ then propose an approach — don't jump straight to a logo or a README rewrite.
   Pitch-black variant on purpose (main background `#000000`). A Brave theme
   cannot recolour web pages; page colour problems on YouTube come from
   DeepDark, not `ports/brave/`.
+- degoog port (`ports/degoog/`, added 2026-12-21): this folder is the source; the live copy
+  sits in the home server's degoog data folder (steps in homelab's runbook).
+  Edit here, copy by hand, restart degoog. Yellow is the small
+  second accent at Sawt's request (result count + source tags).
 - The Pi port's one derived value: `thinkingMax #ff74fd` = magenta lightened 35%
   toward white (same rule as the bright ANSI set). JSON can't carry comments, so
   it's recorded here.

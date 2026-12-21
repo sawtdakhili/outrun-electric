@@ -1,0 +1,107 @@
+/* Outrun Electric for degoog. Colours: ../../PALETTE.md.
+   Magenta marks what is active (tab, focus, caret, buttons); titles are cyan;
+   everything else stays near-neutral. No light version: the light setting
+   gets the same colours. No outside fonts or files. */
+
+:root,
+:root[data-theme="dark"],
+:root[data-theme="light"],
+:root:not([data-theme="dark"]),
+[data-theme="light"] {
+  color-scheme: dark !important;
+
+  --bg: #0c0a20 !important;                 /* bg */
+  --bg-light: #131033 !important;           /* base0 */
+  --bg-hover: #1f1147 !important;           /* base1 */
+  --modal-footer: #090819 !important;       /* bg-alt */
+  --white: #f2f3f7 !important;              /* fg */
+
+  --border: #3b4167 !important;             /* base3 */
+  --border-light: #1f1147 !important;       /* base1 */
+
+  --text-primary: #f2f3f7 !important;       /* fg */
+  --text-secondary: #919ad9 !important;     /* base8 */
+  --text-cite: #919ad9 !important;          /* base8 */
+  --text-snippet: #f2f3f7 !important;       /* fg */
+  --text-link: #42c6ff !important;          /* cyan */
+  --text-link-visited: #a875ff !important;  /* teal */
+
+  --search-bar-bg: #131033 !important;
+  --search-bar-bg-hover: #131033 !important;
+  --btn-bg: #1f1147 !important;
+  --btn-text: #f2f3f7 !important;
+  --overlay-bg: rgba(9, 8, 25, 0.85) !important;
+
+  --accent: #ff2afc !important;             /* magenta */
+  --primary: #ff2afc !important;
+  --primary-hover: #ff74fd !important;      /* magenta, 35% lighter */
+  --primary-rgb: 255, 42, 252 !important;
+  --brand-blue: #ff2afc !important;
+  --brand-yellow: #ffd400 !important;       /* yellow */
+
+  --danger: #e61f44 !important;             /* red */
+  --warning: #ffd400 !important;            /* yellow */
+  --success: #a7da1e !important;            /* green */
+
+  --theme-bar-bg: transparent !important;
+  --theme-bar-text: #919ad9 !important;
+  --theme-bar-border: #3b4167 !important;
+  --theme-pagination-active-bg: #1f1147 !important;
+}
+
+html,
+body {
+  background: #0c0a20 !important;
+}
+
+/* Logo: one colour */
+.logo span,
+.results-logo span,
+.logo-letter { color: #ff2afc !important; }
+
+/* Yellow, the small second accent: the result count and source tags */
+#results-meta,
+.degoog-badge--engine-tag { color: #ffd400 !important; }
+
+/* Search box: thin line, magenta only while typing */
+.search-bar,
+.results-search-bar {
+  border-color: #3b4167 !important;
+  box-shadow: none !important;
+}
+.search-bar:focus-within,
+.results-search-bar:focus-within {
+  border-color: #ff2afc !important;
+}
+input,
+textarea {
+  caret-color: #ff2afc !important;
+}
+
+/* Active tab */
+.results-tab.active {
+  color: #ff2afc !important;
+  border-color: #ff2afc !important;
+  border-bottom-color: #ff2afc !important;
+}
+.results-tab.active::after { background: #ff2afc !important; }
+
+/* Dark text on magenta buttons */
+.degoog-btn--primary { color: #0c0a20 !important; }
+
+/* Boxes: flat, no shadow */
+.degoog-panel,
+.glance-box,
+.sidebar-panel,
+.results-slot-panel {
+  box-shadow: none !important;
+}
+
+::selection {
+  background: #1f1147;
+  color: #f2f3f7;
+}
+
+* {
+  scrollbar-color: #3b4167 transparent;
+}
